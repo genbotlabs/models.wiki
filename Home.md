@@ -46,4 +46,12 @@
 
 <br/>
 
+---
+
+## 💡 References
+
+- 기술 활용 방안
+  - LangGraph
+  - Airflow
+  - AWS 서비스들 (ECS, Fargate 등)
 
