@@ -1,3 +1,6 @@
+## 🗣️ STT 파인튜닝
+- 
+
 ## 🤖 sLLM 파인튜닝
 - [[sLLM model 선정|sLLM-model-선정]]
 
