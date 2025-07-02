@@ -12,4 +12,4 @@
 - 
 
 ## 💡 References
--
+- [[음성 분석 지표(CER vs. WER)|음성 분석 지표(CER vs. WER)]]
