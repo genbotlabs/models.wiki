@@ -1,5 +1,6 @@
 ## 🗣️ STT 파인튜닝
 - [[STT model 선정|STT model 선정]]
+- [[dataset, 전처리 별 Finetuning 결과|dataset, 전처리 별 Finetuning 결과]]
 
 ## 🤖 sLLM 파인튜닝
 - [[sLLM model 선정|sLLM-model-선정]]
