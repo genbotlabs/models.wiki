@@ -1,5 +1,3 @@
-# ⭐ sLLM 개발을 위한 고민 흔적
-
 ## 🤖 sLLM 파인튜닝
 - [[sLLM model 선정|sLLM-model-선정]]
 
