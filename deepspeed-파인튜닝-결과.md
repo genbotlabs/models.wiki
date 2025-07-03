@@ -1,4 +1,5 @@
 ## 🎯 학습 조건 (`TrainingArguments`)
+이 설정은 **대규모 언어모델(10B 이상)**을 제한된 GPU 메모리에서 효율적으로 파인튜닝하고자 할 때 적합합니다.
 
 Hugging Face `transformers` 라이브러리의 `TrainingArguments`를 기반으로 설정된 파인튜닝 조건
 
@@ -43,5 +44,16 @@ Hugging Face `transformers` 라이브러리의 `TrainingArguments`를 기반으�
 
 ---
 
-✅ 이 설정은 **대규모 언어모델(10B 이상)**을 제한된 GPU 메모리에서 효율적으로 파인튜닝하고자 할 때 적합합니다.
+✅ **W&B에서 확인 가능한 항목**
 
+| 항목             | 설명                                                                 |
+|------------------|----------------------------------------------------------------------|
+| `accuracy`       | `accuracy_metric` 으로 계산한 정답률                                |
+| `bertscore_f1`   | `bertscore_metric` 에서 계산된 F1 (정확도 + 일관성 측정)             |
+| `rougeL`         | 요약 품질 평가에 자주 쓰이는 `ROUGE-L` 지표                         |
+| `length_ratio`   | 생성된 답변의 길이와 정답의 길이 비율 (너무 짧거나 긴 응답 여부 파악 가능) |
+| `loss`           | 학습 손실 값 (`Trainer` 자동 로깅)                                  |
+| `eval_loss`      | 검증 손실 값 (500스텝마다)                                          |
+| `learning_rate`  | 현재 스텝 기준 학습률                                                |
+| `train/val steps`| 진행 스텝 수 및 예측                                                 |
+| `GPU 사용량`     | W&B Agent + `wandb.init()` 가 켜져 있다면 GPU 메모리, 사용률 등도 기록 가능 (선택) |
