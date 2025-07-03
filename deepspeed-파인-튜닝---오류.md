@@ -86,3 +86,11 @@ deepspeed <파일 이름.py>
 }
 
 ```
+## Torch.save(model, "solar-10.7b.pt")
+```
+AttributeError: Can't pickle local object 'DeepSpeedEngine._create_module_forward_post_hook.<locals>._module_forward_post_hook'
+
+torch.save(model, "solar-10.7b.pt")  # ❌ DeepSpeed + PEFT 모델 저장 불가
+
+```
+
